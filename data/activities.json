@@ -1153,5 +1153,6 @@
   {"id": "garmin-25291562085", "date": "2026-12-04", "type": "running", "duration_s": 3529, "distance_km": 11.12},
   {"id": "garmin-25299515710", "date": "2026-12-05", "type": "running", "duration_s": 3180, "distance_km": 10.19},
   {"id": "garmin-25308548020", "date": "2026-12-06", "type": "running", "duration_s": 6270, "distance_km": 20.0},
-  {"id": "garmin-25319265259", "date": "2026-12-07", "type": "running", "duration_s": 1623, "distance_km": 5.14}
+  {"id": "garmin-25319265259", "date": "2026-12-07", "type": "running", "duration_s": 1623, "distance_km": 5.14},
+  {"id": "garmin-25329857442", "date": "2026-12-08", "type": "running", "duration_s": 2528, "distance_km": 9.37}
 ]
